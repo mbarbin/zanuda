@@ -93,3 +93,15 @@
    (and
     (= 0.27.0)
     :with-dev-setup))))
+
+(package
+ (name zanuda-dev)
+ (synopsis "Package to regroup dev targets, documentation, and more")
+ (allow_empty)
+ (depends
+  (ocaml
+   (>= 4.14.2))
+  (ocamlformat
+   (= 0.27.0))
+  odig
+  odoc))
