@@ -39,7 +39,7 @@ jobs:
       - name: Setup Dune
         uses: ocaml-dune/setup-dune@v2
         with:
-          version: "3.22.0"
+          version: "3.21.0"
           workspace: ${{ env.DUNE_WORKSPACE }}
           steps: install-dune enable-pkg lazy-update-depexts install-gpatch install-depexts
 
